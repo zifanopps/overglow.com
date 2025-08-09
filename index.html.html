@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Overglow.pk</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #ffe6f0;
+        color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+        background: #ff99cc;
+        color: white;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        box-shadow: 0px 4px 6px rgba(255, 105, 180, 0.3);
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .menu-icon {
+        cursor: pointer;
+        font-size: 26px;
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #ff99cc;
+        position: absolute;
+        top: 55px;
+        right: 0;
+        width: 200px;
+        text-align: right;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        padding: 12px;
+        display: block;
+    }
+
+    .nav-links a:hover {
+        background: #ff66b2;
+    }
+
+    .nav-active {
+        display: flex;
+    }
+
+    /* Products */
+    .product {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        padding: 50px;
+        background: white;
+        margin: 40px auto;
+        max-width: 1100px;
+        border-radius: 10px;
+        box-shadow: 0px 6px 10px rgba(255, 105, 180, 0.2);
+    }
+
+    .product img {
+        width: 320px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .product:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .description {
+        max-width: 550px;
+        line-height: 1.6;
+    }
+
+    /* Buy Button Glow */
+    .buy-btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 12px 20px;
+        background: #ff66b2;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        box-shadow: 0 0 15px #ff66b2;
+        transition: all 0.3s ease;
+    }
+
+    .buy-btn:hover {
+        background: #ff3385;
+        box-shadow: 0 0 25px #ff3385;
+    }
+
+    /* Sections */
+    #home, #about {
+        padding: 50px;
+        text-align: center;
+    }
+
+    #about {
+        background: #ffd6e8;
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">Overglow.pk</div>
+    <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+    <div class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+    </div>
+</div>
+
+<!-- Home Section -->
+<section id="home">
+    <h1>Welcome to Overglow.pk</h1>
+    <p>Your one-stop shop for premium skincare products designed to make your skin healthier, brighter, and more radiant every day.</p>
+</section>
+
+<!-- Products Section -->
+<section id="products">
+    <div class="product">
+        <img src="glow-serum.jpg" alt="Glow Serum">
+        <div class="description">
+            <h2>Glow Serum</h2>
+            <p>Our Glow Serum is packed with powerful vitamins, natural extracts, and antioxidants to deeply nourish your skin. It works to restore hydration, improve skin texture, and give you that natural radiant look you’ve always wanted. Perfect for daily use, it absorbs quickly without leaving any sticky residue. Suitable for all skin types.</p>
+            <a class="buy-btn" href="order.html?product=Glow%20Serum">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="hand-feet.jpg" alt="Hand and Feet Cream">
+        <div class="description">
+            <h2>Hand & Feet Cream</h2>
+            <p>This Hand & Feet Cream is specially formulated to deeply moisturize dry, rough skin. With a blend of shea butter, aloe vera, and vitamin E, it repairs cracks, smooths rough patches, and keeps your hands and feet feeling silky soft all day long. Gentle enough for sensitive skin and ideal for everyday use.</p>
+            <a class="buy-btn" href="order.html?product=Hand%20and%20Feet%20Cream">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="body-lightning.jpg" alt="Body Lightning Cream">
+        <div class="description">
+            <h2>Body Lightning Cream</h2>
+            <p>Our Body Lightning Cream is designed to even out your skin tone and bring out a brighter, healthier complexion. Enriched with safe whitening agents and natural moisturizers, it fades dark spots and nourishes your skin without harsh chemicals. Experience a smoother and more luminous glow with consistent use.</p>
+            <a class="buy-btn" href="order.html?product=Body%20Lightning%20Cream">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="body-lightning-120.jpg" alt="Body Lightning Cream 120g">
+        <div class="description">
+            <h2>Body Lightning Cream 120g</h2>
+            <p>For those who love long-lasting skincare, our 120g Body Lightning Cream offers more of the same powerful formula. This size is perfect for daily body application, ensuring you get consistent brightening results while keeping your skin deeply moisturized and soft.</p>
+            <a class="buy-btn" href="order.html?product=Body%20Lightning%20Cream%20120g">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="body-lightning-80.jpg" alt="Body Lightning Cream 80g">
+        <div class="description">
+            <h2>Body Lightning Cream 80g</h2>
+            <p>Ideal for travel or as a starter size, our 80g Body Lightning Cream delivers the same brightening power in a convenient, portable package. Keep your skin radiant and moisturized wherever life takes you.</p>
+            <a class="buy-btn" href="order.html?product=Body%20Lightning%20Cream%2080g">Buy Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Overglow.pk</h2>
+    <p>At Overglow.pk, we believe in beauty that shines from within. All our products are crafted with safe, high-quality ingredients to deliver visible results while being gentle on your skin.</p>
+</section>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('navLinks').classList.toggle('nav-active');
+    }
+</script>
+
+</body>
+</html>
